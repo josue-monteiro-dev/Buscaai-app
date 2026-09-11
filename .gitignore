@@ -1,0 +1,29 @@
+# .NET build output
+**/bin/
+**/obj/
+**/.vs/
+**/.vscode/
+*.user
+*.suo
+
+# Test and coverage output
+TestResults/
+coverage/
+*.trx
+*.coverage
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Docker local data and logs
+*.log
+docker-data/
+
+# IDE and OS files
+.DS_Store
+Thumbs.db
+
+# Local generated migration verification artifacts
+**/verification.sql
