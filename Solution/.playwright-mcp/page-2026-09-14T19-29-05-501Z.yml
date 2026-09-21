@@ -1,0 +1,198 @@
+- generic [ref=f3e3]:
+  - complementary [ref=f3e4]:
+    - generic [ref=f3e5]:
+      - generic [ref=f3e6]: B
+      - generic [ref=f3e7]: BUSCAAÍ
+    - generic [ref=f3e8]: CONTROL ROOM
+    - navigation "Navegação principal" [ref=f3e9]:
+      - link "⌂ Dashboard" [ref=f3e10] [cursor=pointer]:
+        - /url: "#dashboard"
+        - generic [ref=f3e11]: ⌂
+        - text: Dashboard
+      - link "◫ Solicitações 12" [ref=f3e12] [cursor=pointer]:
+        - /url: "#requests"
+        - generic [ref=f3e13]: ◫
+        - text: Solicitações
+        - generic [ref=f3e14]: "12"
+      - link "♧ Prestadores" [ref=f3e15] [cursor=pointer]:
+        - /url: "#providers"
+        - generic [ref=f3e16]: ♧
+        - text: Prestadores
+      - link "◈ Frota de drones" [ref=f3e17] [cursor=pointer]:
+        - /url: "#fleet"
+        - generic [ref=f3e18]: ◈
+        - text: Frota de drones
+      - link "⌖ Estações" [ref=f3e19] [cursor=pointer]:
+        - /url: "#stations"
+        - generic [ref=f3e20]: ⌖
+        - text: Estações
+      - generic [ref=f3e22]: GESTÃO
+      - link "◉ Usuários" [ref=f3e23] [cursor=pointer]:
+        - /url: "#users"
+        - generic [ref=f3e24]: ◉
+        - text: Usuários
+      - link "▥ Relatórios" [ref=f3e25] [cursor=pointer]:
+        - /url: "#reports"
+        - generic [ref=f3e26]: ▥
+        - text: Relatórios
+      - link "⚙ Configurações" [ref=f3e27] [cursor=pointer]:
+        - /url: "#settings"
+        - generic [ref=f3e28]: ⚙
+        - text: Configurações
+    - generic [ref=f3e29]:
+      - generic [ref=f3e30]: "?"
+      - generic [ref=f3e31]:
+        - strong [ref=f3e32]: Precisa de ajuda?
+        - generic [ref=f3e33]: Acesse a central de suporte
+  - main [ref=f3e34]:
+    - generic [ref=f3e35]:
+      - generic [ref=f3e36]: Dashboard / Visão geral
+      - generic [ref=f3e37]:
+        - button "Notificações" [ref=f3e38] [cursor=pointer]: ♢
+        - generic [ref=f3e40]:
+          - generic [ref=f3e41]: JS
+          - generic [ref=f3e42]:
+            - strong [ref=f3e43]: João Silva
+            - generic [ref=f3e44]: Administrador
+          - generic [ref=f3e45]: ⌄
+    - generic [ref=f3e46]:
+      - generic [ref=f3e47]:
+        - text: SEGUNDA, 14 SET 2026
+        - heading "Visão geral" [level=1] [ref=f3e48]
+        - paragraph [ref=f3e49]: Acompanhe a operação do BuscaAí em tempo real.
+      - generic [ref=f3e50]: Sistema operacional
+    - region "Indicadores principais" [ref=f3e52]:
+      - article [ref=f3e53]:
+        - generic [ref=f3e54]: ↗
+        - generic [ref=f3e55]: Solicitações hoje
+        - strong [ref=f3e56]: "128"
+        - generic [ref=f3e57]:
+          - text: +12,8%
+          - generic [ref=f3e58]: vs. ontem
+      - article [ref=f3e59]:
+        - generic [ref=f3e60]: ◉
+        - generic [ref=f3e61]: Em operação
+        - strong [ref=f3e62]: "24"
+        - generic [ref=f3e63]:
+          - text: "+4"
+          - generic [ref=f3e64]: agora
+      - article [ref=f3e65]:
+        - generic [ref=f3e66]: ◷
+        - generic [ref=f3e67]: Tempo médio
+        - strong [ref=f3e68]: 38 min
+        - generic [ref=f3e69]:
+          - text: "-6,4%"
+          - generic [ref=f3e70]: vs. semana
+      - article [ref=f3e71]:
+        - generic [ref=f3e72]: ★
+        - generic [ref=f3e73]: Satisfação
+        - strong [ref=f3e74]: 4,8
+        - generic [ref=f3e75]:
+          - text: +0,3
+          - generic [ref=f3e76]: este mês
+    - generic [ref=f3e77]:
+      - article [ref=f3e78]:
+        - generic [ref=f3e79]:
+          - generic [ref=f3e80]:
+            - heading "Fluxo de solicitações" [level=2] [ref=f3e81]
+            - paragraph [ref=f3e82]: Volume operacional nas últimas 24 horas
+          - button "Últimas 24h ⌄" [ref=f3e83] [cursor=pointer]
+        - generic [ref=f3e84]:
+          - strong [ref=f3e85]: "128"
+          - generic [ref=f3e86]: +12,8%
+          - generic [ref=f3e87]: vs. período anterior
+        - generic [ref=f3e89]:
+          - generic [ref=f3e90]: "160"
+          - generic [ref=f3e91]: "120"
+          - generic [ref=f3e92]: "80"
+          - generic [ref=f3e93]: "40"
+          - generic [ref=f3e94]: "0"
+        - generic [ref=f3e117]:
+          - generic [ref=f3e118]: 00h
+          - generic [ref=f3e119]: 04h
+          - generic [ref=f3e120]: 08h
+          - generic [ref=f3e121]: 12h
+          - generic [ref=f3e122]: 16h
+          - generic [ref=f3e123]: 20h
+          - generic [ref=f3e124]: agora
+      - article [ref=f3e125]:
+        - generic [ref=f3e126]:
+          - generic [ref=f3e127]:
+            - heading "Saúde da operação" [level=2] [ref=f3e128]
+            - paragraph [ref=f3e129]: Status dos recursos ativos
+          - generic [ref=f3e130]: •••
+        - generic [ref=f3e131]:
+          - generic [ref=f3e132]:
+            - generic [ref=f3e133]: Entregadores online
+            - strong [ref=f3e134]: 86%
+          - text: 142 de 165
+        - generic [ref=f3e137]:
+          - generic [ref=f3e138]:
+            - generic [ref=f3e139]: Drones disponíveis
+            - strong [ref=f3e140]: 72%
+          - text: 18 de 25
+        - generic [ref=f3e143]:
+          - generic [ref=f3e144]:
+            - generic [ref=f3e145]: Estações operacionais
+            - strong [ref=f3e146]: 94%
+          - text: 16 de 17
+        - generic [ref=f3e149]:
+          - text: Atualizado há 2 min
+          - link "Ver detalhes →" [ref=f3e151] [cursor=pointer]:
+            - /url: "#reports"
+    - generic [ref=f3e152]:
+      - generic [ref=f3e153]:
+        - generic [ref=f3e154]:
+          - heading "Solicitações recentes" [level=2] [ref=f3e155]
+          - paragraph [ref=f3e156]: Últimas movimentações da rede
+        - link "Ver todas →" [ref=f3e157] [cursor=pointer]:
+          - /url: "#requests"
+      - table [ref=f3e159]:
+        - rowgroup [ref=f3e160]:
+          - row [ref=f3e161]:
+            - columnheader "ID" [ref=f3e162]
+            - columnheader "ITEM" [ref=f3e163]
+            - columnheader "ROTA" [ref=f3e164]
+            - columnheader "MODALIDADE" [ref=f3e165]
+            - columnheader "STATUS" [ref=f3e166]
+            - columnheader [ref=f3e167]
+        - rowgroup [ref=f3e168]:
+          - row [ref=f3e169]:
+            - cell "BA-2048" [ref=f3e170]
+            - cell [ref=f3e171]:
+              - strong [ref=f3e172]: Notebook preto
+            - cell "Centro → Vila Madalena" [ref=f3e173]
+            - cell "◈Drone" [ref=f3e175]
+            - cell "Em análise" [ref=f3e176]
+            - cell [ref=f3e178]:
+              - button "Abrir BA-2048" [ref=f3e179] [cursor=pointer]: •••
+          - row [ref=f3e180]:
+            - cell "BA-2047" [ref=f3e181]
+            - cell [ref=f3e182]:
+              - strong [ref=f3e183]: Chaves do escritório
+            - cell "Pinheiros → Moema" [ref=f3e184]
+            - cell "♧Entregador" [ref=f3e186]
+            - cell "A caminho" [ref=f3e187]
+            - cell [ref=f3e189]:
+              - button "Abrir BA-2047" [ref=f3e190] [cursor=pointer]: •••
+          - row [ref=f3e191]:
+            - cell "BA-2046" [ref=f3e192]
+            - cell [ref=f3e193]:
+              - strong [ref=f3e194]: Documento
+            - cell "Aclimação → Saúde" [ref=f3e195]
+            - cell "♧Entregador" [ref=f3e197]
+            - cell "Concluída" [ref=f3e198]
+            - cell [ref=f3e200]:
+              - button "Abrir BA-2046" [ref=f3e201] [cursor=pointer]: •••
+          - row [ref=f3e202]:
+            - cell "BA-2045" [ref=f3e203]
+            - cell [ref=f3e204]:
+              - strong [ref=f3e205]: Mochila azul
+            - cell "Paraíso → Bela Vista" [ref=f3e206]
+            - cell "◈Drone" [ref=f3e208]
+            - cell "Aguardando" [ref=f3e209]
+            - cell [ref=f3e211]:
+              - button "Abrir BA-2045" [ref=f3e212] [cursor=pointer]: •••
+    - generic [ref=f3e213]:
+      - generic [ref=f3e214]: BuscaAí Control Room · Ambiente de demonstração
+      - generic [ref=f3e215]: v0.1.0
